@@ -16,7 +16,10 @@ public class MinimumMachines {
     /*
     Brute Force approach
     sort according to start
-    (1, 7) , (3, 6), (6, 7), (8, 9), (9, 14)
+    (1, 7) , (3, 6), (6, 7), (8, 9), (9, 14)  N^2
+    [1, 0, 0 , 1, 0] machine = 1
+    [1, 2, 0, 1, 2] machine =2
+    [1, 2, 3, 1, 2]  machines = 3
     starting from index 0 --> you see with how many pairs it dpesn't overlap
     i.e start = 1 , end = 7 , Machine 1 --> does not overalp with (8, 9)
     keep visited arr == > index 0 and index 3 marked as 1
