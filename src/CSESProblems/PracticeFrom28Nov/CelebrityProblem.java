@@ -1,5 +1,8 @@
 package CSESProblems.PracticeFrom28Nov;
 
+/*
+* https://www.geeksforgeeks.org/problems/the-celebrity-problem/1
+* */
 public class CelebrityProblem {
     public static void main(String[] args){
         int[][] mat = {
