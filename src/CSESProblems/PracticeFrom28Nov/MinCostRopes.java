@@ -2,6 +2,10 @@ package CSESProblems.PracticeFrom28Nov;
 
 import java.util.PriorityQueue;
 
+/*
+* https://www.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1
+*
+* */
 public class MinCostRopes {
 
     public static void main(String[] args){
